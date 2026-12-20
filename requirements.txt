@@ -3,4 +3,4 @@ gunicorn>=22.0
 requests==2.34.2
 cryptography==51.0.1
 schedule>=1.2.2
-msal>=1.39.0
+msal>=1.40.0
